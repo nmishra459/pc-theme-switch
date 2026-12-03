@@ -1,0 +1,6 @@
+*.log
+__pycache__/
+current-theme.txt
+lights-off.flag
+wallpaper-paused.flag
+led_guard.last
